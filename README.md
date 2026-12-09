@@ -36,3 +36,5 @@ y se modifico ## Mejora de mantenibilidad
 - **Problema:** La URL de la API en `criptoService.ts` tenía la lista de monedas escrita a mano (`bitcoin,ethereum,solana`), duplicando la constante `IDS_ADMITIDOS`. Agregar o quitar una moneda exigía cambiar dos lugares.
 - **Cambio:** Construí la URL con `IDS_ADMITIDOS.join(',')`, de modo que la lista de monedas queda definida en un solo lugar (`src/types/cripto.ts`).
 - **Verificación:** `npx tsc -b`, `npm run test` y `npm run build` pasan sin errores, y comprobé manualmente que el listado y el detalle muestran los mismos precios que antes.
+
+la url para la pagina es este https://pulsoabiertoreactgerard.vercel.app/
