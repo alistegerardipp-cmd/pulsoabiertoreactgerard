@@ -1,0 +1,1 @@
+export type TipoEstado = 'inicial' | 'carga' | 'resultado' | 'vacio' | 'error';

@@ -1,0 +1,83 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f5f6f8;
+}
+
+header, main, footer {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1, h2, h3, p { overflow-wrap: anywhere; }
+
+fieldset { border: 1px solid #888; border-radius: 0.5rem; margin-bottom: 1rem; }
+fieldset label { display: block; padding: 0.25rem 0; }
+
+button {
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  font-size: 1rem;
+  border: 2px solid #0b57d0;
+  border-radius: 0.5rem;
+  background: #0b57d0;
+  color: #fff;
+  cursor: pointer;
+}
+button:disabled { background: #666; border-color: #666; cursor: not-allowed; }
+
+:focus-visible { outline: 3px solid #ff9800; outline-offset: 3px; }
+
+#estado {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border: 2px solid #888;
+  border-radius: 0.5rem;
+}
+#estado[data-tipo="carga"]     { border-style: dashed; }
+#estado[data-tipo="resultado"] { border-color: #1b7f3b; }
+#estado[data-tipo="vacio"]     { border-color: #8a6d00; }
+#estado[data-tipo="error"]     { border-color: #b3261e; border-width: 4px; }
+
+#resultados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.tarjeta {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+.tarjeta h3 { margin: 0 0 0.5rem; }
+.precio { font-size: 1.5rem; font-weight: bold; margin: 0; }
+.campo { margin-bottom: 1rem; }
+.campo label { display: block; font-weight: bold; margin-bottom: 0.25rem; }
+.campo input,
+.campo select {
+  width: 100%;
+  max-width: 24rem;
+  min-height: 44px;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 2px solid #888;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+.campo input[aria-invalid="true"] { border-color: #b3261e; border-width: 4px; }
+.error { margin: 0.25rem 0 0; color: #b3261e; font-weight: bold; }
+.tarjeta button { margin-top: 0.75rem; }
+.tarjeta[data-marcada="true"] { border: 3px solid #0b57d0; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 0.75rem; }
+.acciones button { margin-top: 0; }
+.acciones a { display: inline-flex; align-items: center; min-height: 44px; }
+dl { background: #fff; border: 1px solid #ccc; border-radius: 0.75rem; padding: 1rem; }
+dt { font-weight: bold; }
+dd { margin: 0 0 0.75rem; overflow-wrap: anywhere; }
